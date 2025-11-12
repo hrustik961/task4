@@ -1,0 +1,19 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Rider and Visual Studio files
+*.suo
+*.user
+*.userosf
+*.sln.docstates
+*.userprefs
+
+# VS Code files
+.vscode/
+
+# Logs
+*.log
+
+# Packages
+packages/
